@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.5.0 — 2026-12-22
+
+- Added 43 individually reviewed primary-source references; the index now contains 282 resources in 25 categories, retaining every earlier catalog entry.
+- Reviewed the 121-reference backlog for scope and provenance. Addressed 33 references: recovered original publisher/author pages, selected one newer book edition, substituted official documentation for unresolved originals, and consolidated duplicate or older-edition references. Editorially excluded 17 low-value or out-of-scope entries; 71 remain pending with original spreadsheet row provenance retained.
+- Recovered CCN-CERT incident management guides, CrowdStrike's incident tracker, Arsenal Recon BitLocker research, Velociraptor SRUM research, NIST's forensic tool catalog and foundational DFIR bibliography from publishers or authors. Historical editions are explicitly labelled.
+- Added official endpoint, cloud and SOC documentation for Windows Event Forwarding, audit events, PowerShell, VSS, Google SecOps parsing, Cloud Armor, Apigee, Rapid7 InsightIDR, Microsoft Defender XDR, Purview and Okta. Added official alternatives where the original entry could not be recovered.
+- Checked selected public pages and redirects, edition metadata, link format, normalized URL uniqueness and queue reconciliation. Fortinet and ENISA references remain pending where direct verification was unavailable. No binaries, samples or restricted shared documents were downloaded, executed or redistributed; link validation is not operational or legal validation.
+- Kept the simple categorized README format and four-file repository structure.
+
 ## 0.4.0 — 2026-12-22
 
 - Added 62 individually selected references from original standards bodies, government agencies, product documentation and upstream forensic projects; the main list now contains 239 resources in 25 categories.

@@ -2,7 +2,7 @@
 
 A curated list of resources for digital forensics, incident response, SOC investigations and threat hunting.
 
-**239 resources** · Updated 22 December 2026 · [Changelog](CHANGELOG.md) · [Resources pending review](REVIEW.md)
+**282 resources** · Updated 22 December 2026 · [Changelog](CHANGELOG.md) · [Resources pending review](REVIEW.md)
 
 Links are indexed from original publishers and repositories. Historical or archived resources are marked; a successful page or repository check does not establish safety, maintenance, licensing or production compatibility. Use tools and datasets only on authorized systems or isolated labs.
 
@@ -24,6 +24,12 @@ Links are indexed from original publishers and repositories. Historical or archi
 - [Microsoft Defender for Endpoint response actions](<https://learn.microsoft.com/en-us/defender-endpoint/respond-machine-alerts>) — Official guidance for authorized device response actions and their prerequisites.
 - [NIST SP 800-61 Rev. 3](<https://csrc.nist.gov/pubs/sp/800/61/r3/final>) — Current NIST incident response recommendations aligned with CSF 2.0; supersedes Rev. 2.
 - [NIST SP 800-61 Rev. 2](<https://csrc.nist.gov/pubs/sp/800/61/r2/final>) **(superseded)** — Superseded incident handling guide; use Revision 3 for current guidance.
+- [CCN-CERT BP/20 — Cyber crisis management (2020)](<https://www.ccn-cert.cni.es/informes/informes-ccn-cert-publicos/5428-ccn-cert-bp-20-buenas-pra-cticas-en-la-gestio-n-de-cibercrisis-1/file.html>) — Spanish-language guidance on coordinating cybersecurity crises, communications and response responsibilities.
+- [CCN-CERT BP/21 — Ransomware incident management (2021)](<https://www.ccn-cert.cni.es/informes/informes-ccn-cert-publicos/5867-ccn-cert-bp-21-gestion-de-incidentes-de-ransomware-1/file.html?idU=1>) — Spanish-language guide for preparing for and managing ransomware incidents.
+- [CCN-STIC 817 — Cyber incident management (2020)](<https://www.ccn-cert.cni.es/series-ccn-stic/800-guia-esquema-nacional-de-seguridad/988-ccn-stic-817-gestion-de-ciberincidentes/file.html>) **(historical)** — Spanish National Security Framework incident management guidance from the 2020 edition; consult applicable current requirements.
+- [CrowdStrike DFIR incident response tracker](<https://www.crowdstrike.com/en-us/blog/crowdstrike-releases-digital-forensics-and-incident-response-tracker/>) — Publisher introduction to a spreadsheet template for organizing investigation tasks, evidence and response activities.
+- [Microsoft Defender XDR incident cases](<https://learn.microsoft.com/en-us/defender-xdr/investigate-incident-cases>) — Official guidance for reviewing correlated incidents and evidence in the Defender portal.
+- [Microsoft Incident Response Reference Guide](<https://www.microsoft.com/en-us/download/details.aspx?id=103148>) — Microsoft's download page for preparing and coordinating technical, operational and communications activities during incidents.
 
 ## Evidence acquisition & triage
 
@@ -40,6 +46,8 @@ Links are indexed from original publishers and repositories. Historical or archi
 - [Velociraptor](<https://docs.velociraptor.app/docs/overview/>) — Endpoint visibility, forensic artifact collection and response on authorized systems.
 - [Why cloning SSD disks is hard](<https://blog.elcomsoft.com/2019/01/life-after-trim-using-factory-access-mode-for-imaging-ssd-drives/>) — Explains SSD TRIM and limitations for forensic imaging.
 - [Wintriage](<https://www.securizame.com/wintriage-la-herramienta-de-triage-para-el-dfirer-en-windows/>) — Spanish introduction to Windows forensic triage with WinTriage.
+- [BitLocker for DFIR – Part I](<https://arsenalrecon.com/insights/bitlocker-for-dfir-part-i>) — Arsenal Recon explains common BitLocker volume states and their implications for authorized evidence acquisition.
+- [Microsoft BitLocker recovery overview](<https://learn.microsoft.com/en-us/windows/security/operating-system-security/data-protection/bitlocker/recovery-overview>) — Official recovery concepts and prerequisites relevant to handling authorized encrypted evidence.
 
 ## Memory forensics
 
@@ -134,6 +142,17 @@ Links are indexed from original publishers and repositories. Historical or archi
 - [BitsParser](<https://github.com/fireeye/BitsParser>) **(archived)** — Archived parser for Background Intelligent Transfer Service artifacts.
 - [Caching Out: The Value of Shimcache for Investigators](<https://cloud.google.com/blog/topics/threat-intelligence/caching-out-the-val>) **(historical)** — Mandiant research on using Shimcache evidence during investigations.
 - [Digging Up the Past: Windows Registry Forensics Revisited](<https://cloud.google.com/blog/topics/threat-intelligence/digging-up-the-past-windows-registry-forensics-revisited>) **(historical)** — Mandiant research into Windows Registry evidence and interpretation.
+- [Digging into the System Resource Usage Monitor (SRUM)](<https://docs.velociraptor.app/blog/2019/2019-12-31_digging-into-the-system-resource-usage-monitor-srum-afbadb1a375/>) **(historical)** — Original Velociraptor research on SRUM application and network usage evidence, including parsing limitations.
+- [Finding Forensic Goodness in Obscure Windows Event Logs](<https://nasbench.medium.com/finding-forensic-goodness-in-obscure-windows-event-logs-60e978ea45a3>) — Original research by Nasreddine Bencherchali on less commonly examined Windows event channels and their investigative value.
+- [Microsoft Audit Removable Storage (Windows 10)](<https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/audit-removable-storage>) **(version-specific)** — Audit policy reference for tracking object access on removable storage; evidence depends on audit settings.
+- [Microsoft PowerShell logging on Windows (PowerShell 7.6)](<https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_logging_windows?view=powershell-7.6>) **(version-specific)** — Official explanation of available logging mechanisms and configuration for PowerShell on Windows.
+- [Microsoft security audit event 1102 (Windows 10)](<https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-1102>) **(version-specific)** — Field definitions and monitoring considerations for the security audit log clearing event.
+- [Microsoft security audit event 6416 (Windows 10)](<https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-6416>) **(version-specific)** — Field reference for external device recognition events; a device event alone does not establish file access.
+- [Microsoft User Access Logging](<https://learn.microsoft.com/en-us/windows-server/administration/user-access-logging/get-started-with-user-access-logging>) — Windows Server guidance on collecting and interpreting User Access Logging information.
+- [Microsoft Volume Shadow Copy Service](<https://learn.microsoft.com/en-us/windows/win32/vss/volume-shadow-copy-service-portal>) — Official VSS architecture and documentation for understanding shadow copies as potential evidence sources.
+- [Microsoft Windows Event Forwarding for intrusion detection](<https://learn.microsoft.com/en-us/windows/security/operating-system-security/device-management/use-windows-event-forwarding-to-assist-in-intrusion-detection>) — Official guidance for collecting Windows event telemetry with forwarding subscriptions to support investigations.
+- [Velociraptor Windows.Forensics.Prefetch](<https://docs.velociraptor.app/artifact_references/pages/windows.forensics.prefetch/>) — Upstream artifact documentation for parsing Windows Prefetch execution-related records.
+- [Velociraptor Windows.Forensics.Shellbags](<https://docs.velociraptor.app/artifact_references/pages/windows.forensics.shellbags/>) — Upstream artifact reference for extracting Shellbag records and interpreting folder navigation evidence.
 
 ## Linux & Unix forensics
 
@@ -161,6 +180,7 @@ Links are indexed from original publishers and repositories. Historical or archi
 - [Firefox Forensics](<https://kb.digital-detective.net/display/BF/Mozilla+Firefox>) — Technical reference for Mozilla Firefox browser artifacts.
 - [Hindsight](<https://github.com/RyanDFIR/hindsight>) — Forensic analysis of Chromium-based browser evidence.
 - [Internet Explorer Forensics](<https://www.forensafe.com/blogs/internetexplorer.html>) **(historical)** — Internet Explorer artifacts for historical Windows investigations.
+- [Web Browsers Forensics](<https://nasbench.medium.com/web-browsers-forensics-7e99940c579a>) — Author's survey of browser profile artifacts and relevant forensic data sources; validate paths against browser versions.
 
 ## Email & BEC forensics
 
@@ -177,6 +197,7 @@ Links are indexed from original publishers and repositories. Historical or archi
 - [RFC 7208 — SPF](<https://www.rfc-editor.org/info/rfc7208/>) — Sender Policy Framework specification for interpreting sending-domain authorization results.
 - [RFC 9989 — DMARC](<https://www.rfc-editor.org/info/rfc9989/>) — Updated DMARC protocol specification for interpreting domain alignment and authentication policy.
 - [RFC 9990 — DMARC aggregate reporting](<https://www.rfc-editor.org/info/rfc9990/>) — Updated specification for interpreting aggregate DMARC reports.
+- [Forensic Analysis of a Business Email Compromise (I)](<https://www.securityartwork.es/2020/10/19/how-they-steal-e100000-without-blinking-i/>) — Security Art Work case study illustrating investigation of a business email compromise.
 
 ## Document, file & image analysis
 
@@ -225,6 +246,13 @@ Links are indexed from original publishers and repositories. Historical or archi
 - [Microsoft Purview mailbox auditing](<https://learn.microsoft.com/en-us/purview/audit-mailboxes?view=o365-worldwide>) — Microsoft reference for mailbox audit configuration and supported actions.
 - [NIST SP 800-201 — Cloud Computing Forensic Reference Architecture](<https://csrc.nist.gov/pubs/sp/800/201/final>) — NIST reference architecture for addressing forensic readiness and evidence in cloud environments.
 - [Proxmox RAM dump](<https://forum.proxmox.com/threads/dump-guest-memory.63365/>) — Community discussion of collecting memory from Proxmox guests.
+- [AWS secure collection of forensic artifacts into S3](<https://aws.amazon.com/blogs/security/a-framework-for-securely-collecting-forensic-artifacts-into-s3-buckets/>) — AWS architecture for controlled collection and storage of forensic artifacts across accounts.
+- [Google Apigee API Monitoring](<https://docs.cloud.google.com/apigee/docs/api-monitoring>) — Official overview of monitoring API traffic, faults and performance during investigations.
+- [Google Cloud Armor preconfigured WAF rules](<https://docs.cloud.google.com/armor/docs/waf-rules>) — Vendor reference for WAF rule families and sensitivity settings used when interpreting request matches.
+- [How to automate forensic disk collection in AWS](<https://aws.amazon.com/blogs/security/how-to-automate-forensic-disk-collection-in-aws/>) — AWS reference architecture for authorized EBS evidence collection and preservation; review its storage and deployment limitations.
+- [Microsoft Purview search the audit log](<https://learn.microsoft.com/en-us/purview/audit-search>) — Official workflow and prerequisites for searching unified audit records in Microsoft 365 investigations.
+- [Okta System Log API](<https://developer.okta.com/docs/api/openapi/okta-management/management/tags/systemlog>) — Official event API schema for querying identity and administrative activity.
+- [Oracle VirtualBox virtual storage (7.2)](<https://docs.oracle.com/en/virtualization/virtualbox/7.2/user/storage.html>) **(version-specific)** — Official description of virtual disk formats, storage controllers and differencing images; not a forensic mounting procedure.
 
 ## Containers & Kubernetes forensics
 
@@ -253,6 +281,7 @@ Links are indexed from original publishers and repositories. Historical or archi
 - [Sigma documentation](<https://sigmahq.io/docs/>) — Portable detection-rule format for translating log-based detection logic across SIEMs.
 - [SigmaHQ detection rules](<https://github.com/SigmaHQ/sigma>) — Canonical repository of portable detection rules; validate against local telemetry before deployment.
 - [Splunk Security Content](<https://research.splunk.com/>) — Vendor research catalog of detection analytics and investigation context.
+- [Microsoft Kusto Query Language overview](<https://learn.microsoft.com/en-us/kusto/query/?view=microsoft-fabric>) — Microsoft documentation for the query language underlying advanced hunting and related telemetry analysis.
 
 ## SOC platforms & log normalization
 
@@ -265,6 +294,9 @@ Links are indexed from original publishers and repositories. Historical or archi
 - [Security Onion 2.4 documentation](<https://docs.securityonion.net/en/2.4/>) — Maintainer documentation for network security monitoring, alerting and investigation workflows.
 - [Splunk Common Information Model 8.9](<https://help.splunk.com/en/data-management/common-information-model/8.9/introduction/overview-of-the-splunk-common-information-model>) — Vendor reference for shared security data models and normalized fields; check deployed version.
 - [Splunk Enterprise Security 8.7 investigations](<https://help.splunk.com/en/splunk-enterprise-security-8/user-guide/8.7/mission-control/start-investigations-in-splunk-enterprise-security>) — Official documentation for creating and managing investigations in the supported product version.
+- [Google Security Operations default parsers and supported log types](<https://docs.cloud.google.com/chronicle/docs/ingestion/parser-list/supported-default-parsers>) — Vendor list of supported telemetry sources and default parsers for normalization into UDM.
+- [Rapid7 InsightIDR Log Search](<https://docs.rapid7.com/insightidr/log-search/>) — Official guidance on querying collected logs, timestamp handling and interpreting results.
+- [Rapid7 InsightIDR searchable log sets](<https://docs.rapid7.com/insightidr/log-sets-you-can-search/>) — Vendor reference for searchable event types and log sets used to scope investigations.
 
 ## Threat intelligence
 
@@ -280,6 +312,8 @@ Links are indexed from original publishers and repositories. Historical or archi
 
 - [Writing DFIR Reports: A Primer](<https://www.forensicfocus.com/articles/writing-dfir-reports-a-primer/>) — Introduction to structuring digital forensic investigation reports.
 - [Writing Tips for IT Professionals](<https://zeltser.com/writing-tips-for-it-professionals/>) — Advice for writing clear technical reports.
+- [Cómo escribir informes de incidentes de seguridad](<https://www.securityartwork.es/2019/03/18/como-escribir-informes-de-incidentes-de-seguridad/>) — Spanish-language guidance on incident report structure, audiences and reporting phases from Security Art Work.
+- [Cómo escribir informes técnicos y no morir en el intento (I)](<https://www.securityartwork.es/2019/02/18/como-escribir-informes-tecnicos-y-no-morir-en-el-intento-i/>) — Spanish-language author guidance on planning and writing clear technical reports.
 
 ## Forensic tool collections
 
@@ -288,6 +322,7 @@ Links are indexed from original publishers and repositories. Historical or archi
 - [Didier Stevens - Software](<http://blog.didierstevens.com/my-software/>) *(HTTP)* — Author's security and forensic utility collection.
 - [NirSoft Tools](<https://www.nirsoft.net/>) — Collection of Windows utilities; validate tool behavior before case work.
 - [SIFT Workstation](<https://www.sans.org/tools/sift-workstation>) — SANS forensic workstation distribution and tool collection.
+- [NIST Computer Forensics Tools & Techniques Catalog](<https://toolcatalog.nist.gov/>) — Searchable NIST catalog for identifying forensic tool capabilities; inclusion does not establish independent validation.
 
 ## Training & datasets
 
@@ -314,6 +349,14 @@ Links are indexed from original publishers and repositories. Historical or archi
 ## Books
 
 - [Gestión de incidentes de ciberseguridad — Maite Moreno](<https://www.ra-ma.es/libro/gestion-de-incidentes-de-ciberseguridad_193368/>) — Spanish-language book on cybersecurity incident management.
+- [File System Forensic Analysis — Brian Carrier (2005)](<https://www.informit.com/store/file-system-forensic-analysis-9780134439556>) **(historical)** — Foundational treatment of disk structures and filesystem evidence interpretation; use alongside modern filesystem documentation.
+- [Forensic Discovery — Dan Farmer and Wietse Venema (2005)](<https://www.informit.com/store/forensic-discovery-9780201634976>) **(historical)** — Foundational discussion of host evidence, temporal analysis and forensic reasoning.
+- [Incident Response & Computer Forensics (3rd ed., 2014)](<https://www.mheducation.com/highered/mhp/product/incident-response-computer-forensics-third-edition.html?viewOption=student>) **(historical)** — Luttgens, Pepe and Mandia cover incident preparation, investigation, preservation and remediation; supplement outdated platform guidance.
+- [Intelligence-Driven Incident Response — Brown and Roberts (2nd ed., 2023)](<https://www.oreilly.com/library/view/intelligence-driven-incident-response/9781098120672/>) — Publisher reference for applying threat intelligence to investigation, analysis and response.
+- [Network Forensics — Sherri Davidoff and Jonathan Ham (2012)](<https://www.informit.com/store/network-forensics-tracking-hackers-through-cyberspace-9780132565103>) **(historical)** — Foundational network evidence collection and analysis reference; supplement with current network and cloud protocols.
+- [The Art of Memory Forensics — Ligh, Case, Levy and Walters (2014)](<https://volatilityfoundation.org/the-art-of-memory-forensics/>) **(historical)** — Authors' introduction to their foundational memory analysis book; its Volatility 2-era tooling requires modern equivalents.
+- [Windows Forensic Analysis Toolkit — Harlan Carvey (4th ed., 2014)](<https://shop.elsevier.com/books/windows-forensic-analysis-toolkit/carvey/978-0-12-417157-2>) **(historical)** — Reference for Windows forensic investigation methods from the fourth edition; platform examples are legacy.
+- [Windows Registry Forensics — Harlan Carvey (2nd ed., 2016)](<https://shop.elsevier.com/books/windows-registry-forensics/carvey/978-0-12-803291-6>) **(historical)** — Publisher reference for registry hive structure and forensic interpretation; verify artifacts on current Windows versions.
 
 ## Career & certifications
 

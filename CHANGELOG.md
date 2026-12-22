@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.7.0 — 2026-12-22
+
+- Added 17 carefully selected open-source or author-declared public-domain scripts and utilities from 15 public, non-archived upstream repositories. The index now contains 322 resources in the existing 26 categories; all 305 earlier links are preserved.
+- Screened 32 candidate repositories (30 public and non-archived, two unavailable in the GitHub metadata check). Checked selected upstream README capabilities, license terms or identifiers, default-branch commit metadata, and the source headers of three individual Didier Stevens scripts. Recency is a signal, not a maintenance guarantee; no code or forensic samples were downloaded for execution.
+- Expanded local log and web-access analysis, SQL-based processing of evidence exports, JSON/YAML comparison, warning-list and URL/IOC triage, IP prefix consolidation, offline Windows artifact parsing, static PDF triage, encoded-string extraction and fuzzy file comparison, and YARA rule parsing.
+- Deferred projects with explicit alpha/beta/experimental status, declared lack of maintenance, conflicting license metadata, unverified licensing, overlapping functionality, or unnecessary proprietary/bundled-tool dependencies. The screening notes are recorded separately from the original spreadsheet backlog in REVIEW.md.
+- Checked category membership, Markdown link format, normalized URL uniqueness and existing link preservation. This is a documentary assessment, not an execution test, security audit, or guarantee of compatibility. Optional remote lookups must be disabled for sensitive evidence.
+
 ## 0.6.0 — 2026-12-22
 
 - Reoriented the atlas toward small open-source scripts, command-line utilities and automation libraries that reduce repetitive SOC/DFIR work, rather than adding proprietary vendor products or documentation.

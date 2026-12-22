@@ -2,12 +2,16 @@
 
 Open-source scripts, command-line utilities and supporting references for digital forensics, incident response, SOC investigations and threat hunting.
 
-**305 resources** · Updated 22 December 2026 · [Changelog](CHANGELOG.md) · [Resources pending review](REVIEW.md)
+**322 resources** · Updated 22 December 2026 · [Changelog](CHANGELOG.md) · [Resources pending review](REVIEW.md)
 
 Links are indexed from original publishers and repositories. Historical or archived resources are marked; a successful page or repository check does not establish safety, maintenance, licensing or production compatibility. Use tools and datasets only on authorized systems or isolated labs.
 
 ## Analyst workflow scripts & utilities
 
+- [jd](<https://github.com/josephburnett/jd>) *(MIT)* — Compare structured JSON or YAML exports to identify changes between investigation snapshots and configuration versions.
+- [lnav](<https://github.com/tstack/lnav>) *(BSD-2-Clause)* — Navigate, correlate and filter local log files and JSON Lines by time, search patterns or SQLite expressions.
+- [sqlite-utils](<https://github.com/simonw/sqlite-utils>) *(Apache-2.0)* — Query CSV, JSON and SQLite exports locally with SQL; use evidence copies or in-memory queries for transformations.
+- [yq](<https://github.com/mikefarah/yq>) *(MIT)* — Query and transform YAML, JSON and other structured files for detection-rule and automation workflows; preserve original evidence.
 - [csvkit](<https://github.com/wireservice/csvkit>) *(MIT)* — Command-line CSV utilities for inspecting headers, cleaning malformed rows, calculating statistics and transforming tabular exports.
 - [jq](<https://github.com/jqlang/jq>) *(MIT)* — Filter, transform and aggregate JSON or JSONL security exports locally from the command line.
 - [Miller](<https://github.com/johnkerl/miller>) *(BSD-2-Clause)* — Filter, join, deduplicate and summarize CSV, TSV and JSON records without a SIEM.
@@ -101,6 +105,9 @@ Links are indexed from original publishers and repositories. Historical or archi
 
 ## Windows forensics
 
+- [AppCompatCacheParser](<https://github.com/EricZimmerman/AppCompatCacheParser>) *(MIT)* — Parse ShimCache records from an offline SYSTEM hive into CSV; individual entries do not independently establish program execution.
+- [LECmd](<https://github.com/EricZimmerman/LECmd>) *(MIT)* — Extract metadata from Windows LNK shortcut artifacts into CSV or JSON for file and user activity investigations.
+- [RBCmd](<https://github.com/EricZimmerman/RBCmd>) *(MIT)* — Parse Windows Recycle Bin metadata and export original paths, deletion timestamps and sizes for investigation.
 - [AmcacheParser](<https://github.com/EricZimmerman/AmcacheParser>) *(MIT)* — Extracts Amcache application and file inventory data into CSV; inventory alone does not establish execution.
 - [evtx_dump](<https://github.com/omerbenamram/evtx>) *(MIT / Apache-2.0)* — Fast command-line parser that exports offline Windows EVTX records as JSONL or XML without requiring Windows.
 - [EVTXtract](<https://github.com/williballenthin/EVTXtract>) *(Apache-2.0)* — Attempts to reconstruct EVTX fragments from raw evidence; recovered records may be incomplete and need corroboration.
@@ -220,6 +227,10 @@ Links are indexed from original publishers and repositories. Historical or archi
 
 ## Document, file & image analysis
 
+- [base64dump.py](<https://github.com/DidierStevens/DidierStevensSuite/blob/master/base64dump.py>) *(author-declared public domain)* — Locate and decode encoded strings in local files for artifact analysis without executing the decoded content.
+- [pdf-parser.py](<https://github.com/DidierStevens/DidierStevensSuite/blob/master/pdf-parser.py>) *(author-declared public domain)* — Inspect PDF objects, streams and metadata for further static analysis on an isolated evidence copy.
+- [PDFiD (pdfid.py)](<https://github.com/DidierStevens/DidierStevensSuite/blob/master/pdfid.py>) *(author-declared public domain)* — Quick static triage of PDF structure and suspicious keywords without opening documents in a viewer; findings are indicators, not a verdict.
+- [ssdeep](<https://github.com/ssdeep-project/ssdeep>) *(GPL-2.0)* — Calculate fuzzy hashes and compare files by approximate similarity for triage; not a cryptographic integrity check.
 - [ExifTool](<https://github.com/exiftool/exiftool>) — Reads and inspects metadata across many file formats.
 - [FLARE capa](<https://github.com/mandiant/capa>) — Static analysis tool for identifying capabilities in suspicious executables in controlled environments.
 - [FLARE FLOSS](<https://github.com/mandiant/flare-floss>) — Static extraction of strings from suspicious binaries in isolated forensic analysis.
@@ -231,6 +242,7 @@ Links are indexed from original publishers and repositories. Historical or archi
 
 ## Network forensics
 
+- [aggregate6](<https://github.com/job/aggregate6>) *(BSD-2-Clause)* — Consolidate IPv4 and IPv6 prefix lists for analysis and review; verify coverage before using the output in blocking policies.
 - [tcpflow](<https://github.com/simsong/tcpflow>) *(GPL-3.0)* — Reassembles TCP byte streams from authorized offline packet captures for examination; protect extracted sensitive content.
 - [Checkpoint - Log fields Description](<https://support.checkpoint.com/results/sk/sk144192>) — Vendor reference for Check Point log field interpretation.
 - [Fiddler](<http://www.telerik.com/fiddler>) *(HTTP)* — Web traffic inspection and HTTP troubleshooting proxy.
@@ -282,6 +294,7 @@ Links are indexed from original publishers and repositories. Historical or archi
 
 ## Application & remote access forensics
 
+- [GoAccess](<https://github.com/allinurl/goaccess>) *(MIT)* — Analyze local web access logs to summarize requests, IPs, status codes and traffic patterns; configure the correct log format.
 - [RDP Bitmap Cache parser.](<https://github.com/ANSSI-FR/bmc-tools>) — ANSSI parser for RDP bitmap cache artifacts.
 - [RDP Forensics](<https://dfironthemountain.wordpress.com/2019/02/15/rdp-event-log-dfir/>) — Introduction to Remote Desktop Protocol forensic event logs.
 - [Windows RDP-Related Event Logs: Identification, Tracking, and Investigation](<https://ponderthebits.com/2018/02/windows-rdp-related-event-logs-identification-tracking-and-investigation/>) — Reference for identifying and correlating RDP-related Windows events.
@@ -289,6 +302,7 @@ Links are indexed from original publishers and repositories. Historical or archi
 
 ## Detection engineering & threat hunting
 
+- [Plyara](<https://github.com/plyara/plyara>) *(Apache-2.0)* — Parse YARA rules into JSON or Python objects for batch review and tooling; validate rule behavior separately with the intended engine.
 - [APT-Hunter](<https://github.com/ahmedkhlief/APT-Hunter>) *(GPL-3.0)* — Python EVTX triage CLI that generates CSV or Excel investigation timelines; validate detections and avoid external enrichment of sensitive evidence.
 - [DeepBlueCLI](<https://github.com/sans-blue-team/DeepBlueCLI>) *(GPL-3.0)* — PowerShell scripts for identifying notable activity in saved Windows Event Logs; interpret matches in context.
 - [Sigma CLI](<https://github.com/SigmaHQ/sigma-cli>) *(LGPL-2.1)* — Command-line rule conversion and validation with pySigma, including supported offline event-analysis workflows.
@@ -324,6 +338,9 @@ Links are indexed from original publishers and repositories. Historical or archi
 
 ## Threat intelligence
 
+- [PyMISPWarningLists](<https://github.com/MISP/PyMISPWarningLists>) *(BSD-3-Clause)* — Check indicators locally against MISP warning lists without a MISP server; matches require analyst review, not automatic exclusion.
+- [tldextract](<https://github.com/john-kurkowski/tldextract>) *(BSD-3-Clause)* — Separate subdomains, registered domains and public suffixes for IOC grouping; configure the bundled or local suffix list for offline operation.
+- [Unfurl](<https://github.com/RyanDFIR/unfurl>) *(Apache-2.0)* — Decode URL components, embedded timestamps and identifiers via its local CLI; keep remote lookups disabled for sensitive URLs.
 - [iocsearcher](<https://github.com/malicialab/iocsearcher>) *(MIT)* — CLI and Python library for extracting and deduplicating defanged and plain indicators from local reports and documents.
 - [PyMISP](<https://github.com/MISP/PyMISP>) *(BSD-2-Clause)* — Python API library and example scripts for integrating indicator workflows with authorized MISP instances.
 - [CISA Known Exploited Vulnerabilities (KEV) data](<https://github.com/cisagov/kev-data>) — CISA's official repository mirror of the known exploited vulnerabilities catalog.

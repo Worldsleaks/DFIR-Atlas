@@ -199,3 +199,37 @@ Preserved for provenance, without publishing the original links. These entries a
 - **My Journey into Academia** — Personal career anecdote rather than a DFIR methodology. (source row 286).
 - **Canal de informática forense de Telegram (Spanish/English)** — Social channel; insufficient stable technical documentation. (source row 300, 355).
 - **Twitter list with users focused in digital forensics** — Social list; unstable and not a primary technical reference. (source row 298).
+
+## 0.7.0 candidate screening — 22 December 2026
+
+This scan is separate from the original spreadsheet queue above. Screened 32 candidate repositories; 30 were public and non-archived, and two were unavailable in the metadata check. Accepted 17 individual references from 15 repositories. Selection favored small, local, task-specific tools or automation libraries with a documented license or an explicit public-domain declaration. Dates and commit IDs below describe the observed default-branch head, not an assurance of active maintenance, release stability or security. No candidate code was executed.
+
+| Upstream repository | Selected references | Observed head date | Commit prefix |
+| --- | --- | --- | --- |
+| allinurl/goaccess | GoAccess | 2026-12-19 | `857fbbf8e02d` |
+| DidierStevens/DidierStevensSuite | PDFiD (pdfid.py), pdf-parser.py, base64dump.py | 2026-12-04 | `6ed6567ae89e` |
+| EricZimmerman/AppCompatCacheParser | AppCompatCacheParser | 2026-12-01 | `71f5b15ea90e` |
+| EricZimmerman/LECmd | LECmd | 2026-11-28 | `379f3dc2997c` |
+| EricZimmerman/RBCmd | RBCmd | 2026-11-21 | `404cd319d7d8` |
+| job/aggregate6 | aggregate6 | 2026-08-09 | `3723f897cb1a` |
+| john-kurkowski/tldextract | tldextract | 2026-10-04 | `bf7922f0e472` |
+| josephburnett/jd | jd | 2026-12-20 | `80062ef62ba7` |
+| mikefarah/yq | yq | 2026-12-22 | `5a4201d7c82c` |
+| MISP/PyMISPWarningLists | PyMISPWarningLists | 2026-10-25 | `550d8acbee5d` |
+| plyara/plyara | Plyara | 2025-02-06 | `0103fed8f19a` |
+| RyanDFIR/unfurl | Unfurl | 2026-12-04 | `25c5f5a521e6` |
+| simonw/sqlite-utils | sqlite-utils | 2026-12-14 | `ede1f8ff4d8b` |
+| ssdeep-project/ssdeep | ssdeep | 2026-08-13 | `5ae3e5363281` |
+| tstack/lnav | lnav | 2026-12-20 | `2a0d5b4feb0e` |
+
+The individual Didier Stevens scripts were checked at their source headers: PDFiD 0.2.10 (2025-03-05), pdf-parser.py 0.7.14 (2026-03-07) and base64dump.py 0.0.30 (2026-05-06). The author declares those source files public domain. The main README links to each script, not a duplicate collection index.
+
+### Deferred examples
+
+- libewf and libesedb: upstream README describes the current development branch as experimental; libvshadow is marked alpha. A later review may select a specifically validated stable release.
+- DFIR-OGRE: upstream explicitly identifies the current release as beta. Revisit after stabilization.
+- yarGen: upstream explicitly states it is not maintained.
+- FATT: license badge and repository license file disagree, and the observed head dates to 2022; deferred pending a clearer and current validation.
+- APOLLO: observed head dates to 2020, supported platform versions are legacy and the gather workflow changes permissions/ownership; defer in favor of current read-only evidence workflows.
+- csv2XLsheet: no license was confirmed at the checked license path; README states input-line errors are ignored and logged. Defer pending additional license and validation review.
+- Broader data-wrangling tools and bundled forensic wrappers were not promoted where existing resources cover the need or dependency provenance was unclear.

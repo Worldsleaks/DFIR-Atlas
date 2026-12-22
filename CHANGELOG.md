@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.6.0 — 2026-12-22
+
+- Reoriented the atlas toward small open-source scripts, command-line utilities and automation libraries that reduce repetitive SOC/DFIR work, rather than adding proprietary vendor products or documentation.
+- Added 23 public, non-archived upstream repositories with documented open-source licensing; the main index now contains 305 resources in 26 categories. License identifiers are shown beside the new entries.
+- Introduced an analyst workflow category for local CSV and JSON processing (jq, Miller and csvkit) and expanded IOC normalization, MISP integration, evidence hashing, offline EVTX conversion and recovery, Windows and Linux artifact parsing, email extraction, network evidence and Sigma workflows.
+- Selected specific executable tools from established open-source projects rather than adding additional generic project indexes. Excluded source-available projects without an open-source license, ambiguous licenses, collections requiring proprietary bundled binaries, and platforms that add unnecessary complexity.
+- Checked upstream repository metadata, README capabilities, license terms or identifiers, normalized URL uniqueness and existing reference preservation. This is a documentary review, not code execution, security audit, or compatibility validation. Optional external enrichment should be disabled for sensitive evidence.
+- Preserved prior supporting documentation and the review backlog; no new vendor product references were added.
+
 ## 0.5.0 — 2026-12-22
 
 - Added 43 individually reviewed primary-source references; the index now contains 282 resources in 25 categories, retaining every earlier catalog entry.

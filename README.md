@@ -1,10 +1,16 @@
 # DFIR Atlas
 
-A curated list of resources for digital forensics, incident response, SOC investigations and threat hunting.
+Open-source scripts, command-line utilities and supporting references for digital forensics, incident response, SOC investigations and threat hunting.
 
-**282 resources** · Updated 22 December 2026 · [Changelog](CHANGELOG.md) · [Resources pending review](REVIEW.md)
+**305 resources** · Updated 22 December 2026 · [Changelog](CHANGELOG.md) · [Resources pending review](REVIEW.md)
 
 Links are indexed from original publishers and repositories. Historical or archived resources are marked; a successful page or repository check does not establish safety, maintenance, licensing or production compatibility. Use tools and datasets only on authorized systems or isolated labs.
+
+## Analyst workflow scripts & utilities
+
+- [csvkit](<https://github.com/wireservice/csvkit>) *(MIT)* — Command-line CSV utilities for inspecting headers, cleaning malformed rows, calculating statistics and transforming tabular exports.
+- [jq](<https://github.com/jqlang/jq>) *(MIT)* — Filter, transform and aggregate JSON or JSONL security exports locally from the command line.
+- [Miller](<https://github.com/johnkerl/miller>) *(BSD-2-Clause)* — Filter, join, deduplicate and summarize CSV, TSV and JSON records without a SIEM.
 
 ## Standards & fundamentals
 
@@ -33,6 +39,7 @@ Links are indexed from original publishers and repositories. Historical or archi
 
 ## Evidence acquisition & triage
 
+- [hashdeep](<https://github.com/jessek/hashdeep>) *(public-domain / GPL-2.0 code)* — Recursively hash evidence files and compare against known manifests; prefer SHA-256 for integrity checks and validate this legacy utility.
 - [Arsenal Image Mounter](<https://arsenalrecon.com/downloads/>) — Mount disk images for forensic examination.
 - [BitLocker for DFIR – Part II](<https://arsenalrecon.com/insights/bitlocker-for-dfir-part-ii>) — Technical discussion of BitLocker considerations during forensic collection.
 - [CyLR](<https://github.com/orlikoski/CyLR>) — Collects common system artifacts for incident triage.
@@ -64,6 +71,7 @@ Links are indexed from original publishers and repositories. Historical or archi
 
 ## Filesystems, storage & file recovery
 
+- [INDXParse](<https://github.com/williballenthin/INDXParse>) *(Apache-2.0)* — Python command-line scripts for examining NTFS index and MFT records, including filesystem timeline output.
 - [analyzeMFT](<https://github.com/rowingdude/analyzeMFT>) — Python-based NTFS MFT parser.
 - [bulk\_extractor](<https://github.com/simsong/bulk_extractor>) — Extracts features from disk images and raw data without relying on file systems.
 - [Dissect](<https://github.com/fox-it/dissect>) — Framework for accessing and analyzing forensic artifacts from disk and file formats.
@@ -93,6 +101,13 @@ Links are indexed from original publishers and repositories. Historical or archi
 
 ## Windows forensics
 
+- [AmcacheParser](<https://github.com/EricZimmerman/AmcacheParser>) *(MIT)* — Extracts Amcache application and file inventory data into CSV; inventory alone does not establish execution.
+- [evtx_dump](<https://github.com/omerbenamram/evtx>) *(MIT / Apache-2.0)* — Fast command-line parser that exports offline Windows EVTX records as JSONL or XML without requiring Windows.
+- [EVTXtract](<https://github.com/williballenthin/EVTXtract>) *(Apache-2.0)* — Attempts to reconstruct EVTX fragments from raw evidence; recovered records may be incomplete and need corroboration.
+- [JLECmd](<https://github.com/EricZimmerman/JLECmd>) *(MIT)* — Parses Windows Jump Lists and exports recent item and destination metadata as CSV or JSON.
+- [PECmd](<https://github.com/EricZimmerman/PECmd>) *(MIT)* — Command-line Prefetch parser that exports execution-related metadata and run timestamps to CSV or JSON.
+- [RECmd](<https://github.com/EricZimmerman/RECmd>) *(MIT)* — Searches offline Registry hives and exports selected artifacts; replay transaction logs only on evidence copies.
+- [regrippy](<https://github.com/airbus-cert/regrippy>) *(Apache-2.0)* — Python 3 Registry extraction framework with extensible plugins for scripted offline investigations.
 - [Attack and Defense Around PowerShell Event Logging](<https://nsfocusglobal.com/attack-and-defense-around-powershell-event-logging/>) — Discussion of PowerShell event log coverage and defensive investigation.
 - [Awesome EventID resources](<https://github.com/stuhli/awesome-event-ids>) — Community index of Windows event IDs and references.
 - [Background Activity Moderator (BAM) - BAM Internals](<https://dfir.ru/2020/04/08/bam-internals/>) — Technical explanation of the Background Activity Moderator artifact.
@@ -156,6 +171,7 @@ Links are indexed from original publishers and repositories. Historical or archi
 
 ## Linux & Unix forensics
 
+- [pylast](<https://github.com/ForensicFoundry/pylast>) *(GPL-3.0-or-later)* — Single-file Python parser for wtmp, wtmpdb, auth.log and journal evidence with TSV or SQLite export; validate source formats against known fixtures.
 - [Linux Audit userspace](<https://github.com/linux-audit/audit-userspace>) — Upstream audit subsystem utilities for collecting and interpreting Linux audit records.
 - [Linux proc(5)](<https://man7.org/linux/man-pages/man5/proc.5.html>) — Linux manual describing process and kernel information exposed through the proc filesystem.
 - [Red Hat Enterprise Linux 9 — System auditing](<https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/security_hardening/auditing-the-system_security-hardening>) — Vendor reference for Linux audit configuration, audit records and reporting.
@@ -184,6 +200,9 @@ Links are indexed from original publishers and repositories. Historical or archi
 
 ## Email & BEC forensics
 
+- [eml_parser](<https://github.com/GOVCERT-LU/eml_parser>) *(AGPL-3.0)* — Python parser that transforms local EML messages into structured JSON with headers, indicators and attachment metadata.
+- [extract-msg](<https://github.com/TeamMsgExtractor/msg-extractor>) *(GPL-3.0)* — CLI and Python package for extracting Outlook MSG message content and attachment metadata; handle extracted files in isolation.
+- [mail-parser](<https://github.com/SpamScope/mail-parser>) *(Apache-2.0)* — Command-line and Python email parser for analyzing malformed messages and exporting structured message details.
 - [Email forensic investigations](<https://www.forensicfocus.com/articles/email-forensics-investigation-techniques/>) — Overview of techniques for email investigations.
 - [Email Forensics](<https://www.metaspike.com/blog/>) — Publisher blog focused on email evidence and forensic analysis.
 - [Email Forensics; 2. Headers and Body](<https://medium.com/@p.matkovski/email-forensics-2-headers-and-body-3e6280820983>) — Explains message headers and body examination.
@@ -212,6 +231,7 @@ Links are indexed from original publishers and repositories. Historical or archi
 
 ## Network forensics
 
+- [tcpflow](<https://github.com/simsong/tcpflow>) *(GPL-3.0)* — Reassembles TCP byte streams from authorized offline packet captures for examination; protect extracted sensitive content.
 - [Checkpoint - Log fields Description](<https://support.checkpoint.com/results/sk/sk144192>) — Vendor reference for Check Point log field interpretation.
 - [Fiddler](<http://www.telerik.com/fiddler>) *(HTTP)* — Web traffic inspection and HTTP troubleshooting proxy.
 - [Making the Most Out of WLAN Event Log Artifacts](<https://www.sans.org/blog/making-the-most-out-of-wlan-event-log-artifacts/>) — Investigative use of Windows wireless network event logs.
@@ -269,6 +289,10 @@ Links are indexed from original publishers and repositories. Historical or archi
 
 ## Detection engineering & threat hunting
 
+- [APT-Hunter](<https://github.com/ahmedkhlief/APT-Hunter>) *(GPL-3.0)* — Python EVTX triage CLI that generates CSV or Excel investigation timelines; validate detections and avoid external enrichment of sensitive evidence.
+- [DeepBlueCLI](<https://github.com/sans-blue-team/DeepBlueCLI>) *(GPL-3.0)* — PowerShell scripts for identifying notable activity in saved Windows Event Logs; interpret matches in context.
+- [Sigma CLI](<https://github.com/SigmaHQ/sigma-cli>) *(LGPL-2.1)* — Command-line rule conversion and validation with pySigma, including supported offline event-analysis workflows.
+- [Takajō](<https://github.com/Yamato-Security/takajo>) *(AGPL-3.0)* — Processes Hayabusa results into focused timelines, event summaries and process relationships; keep optional online lookups disabled for sensitive evidence.
 - [Google Security Operations UDM overview](<https://docs.cloud.google.com/chronicle/docs/event-processing/udm-overview>) — Official normalized event model reference for interpreting Chronicle telemetry.
 - [Google Security Operations UDM search](<https://docs.cloud.google.com/chronicle/docs/investigation/udm-search>) — Official investigation search reference for normalized security events.
 - [Google Security Operations YARA-L rules](<https://docs.cloud.google.com/chronicle/docs/yara-l/yara-l-2-0-examples>) — Official examples of single- and multi-event detection rules for defensive correlation.
@@ -300,6 +324,8 @@ Links are indexed from original publishers and repositories. Historical or archi
 
 ## Threat intelligence
 
+- [iocsearcher](<https://github.com/malicialab/iocsearcher>) *(MIT)* — CLI and Python library for extracting and deduplicating defanged and plain indicators from local reports and documents.
+- [PyMISP](<https://github.com/MISP/PyMISP>) *(BSD-2-Clause)* — Python API library and example scripts for integrating indicator workflows with authorized MISP instances.
 - [CISA Known Exploited Vulnerabilities (KEV) data](<https://github.com/cisagov/kev-data>) — CISA's official repository mirror of the known exploited vulnerabilities catalog.
 - [FIRST CVSS 4.0](<https://www.first.org/cvss/v4.0/>) — Official specification for communicating vulnerability severity; not a measure of local exposure.
 - [FIRST EPSS](<https://www.first.org/epss/>) — Probability-based vulnerability exploitation forecast to support risk prioritization.

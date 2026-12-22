@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.4.0 — 2026-12-22
+
+- Added 62 individually selected references from original standards bodies, government agencies, product documentation and upstream forensic projects; the main list now contains 239 resources in 25 categories.
+- Added dedicated Linux/Unix, macOS/mobile, containers/Kubernetes, and SOC platforms/log normalization sections.
+- Expanded Windows event logs, identity, email authentication (including RFC 9989 and RFC 9990), network/cloud investigations, threat intelligence and digital evidence validation.
+- Prioritized official telemetry references for Microsoft Defender, Entra ID, Google Security Operations, Cloud Armor, Splunk Enterprise Security, ArcSight CEF, OCSF and related platforms. Version-specific references are labelled where relevant.
+- Retrieved the selected publisher or project pages and checked metadata for new GitHub repositories. This is a link and relevance review, not exhaustive tool testing, license review, or a guarantee of current compatibility. Unconfirmed candidates were left out.
+- Kept a single categorized README with one-sentence descriptions and preserved the existing review queue.
+
 ## 0.3.0 — 2026-12-22
 
 - Added 27 carefully selected links to official standards, publisher documentation, defensive open-source tools, and research datasets.

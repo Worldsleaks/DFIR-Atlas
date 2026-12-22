@@ -2,13 +2,16 @@
 
 A curated list of resources for digital forensics, incident response, SOC investigations and threat hunting.
 
-**177 resources** · Updated 22 December 2026 · [Changelog](CHANGELOG.md) · [Resources pending review](REVIEW.md)
+**239 resources** · Updated 22 December 2026 · [Changelog](CHANGELOG.md) · [Resources pending review](REVIEW.md)
 
 Links are indexed from original publishers and repositories. Historical or archived resources are marked; a successful page or repository check does not establish safety, maintenance, licensing or production compatibility. Use tools and datasets only on authorized systems or isolated labs.
 
 ## Standards & fundamentals
 
+- [ASD ACSC best practices for event logging and threat detection](<https://www.cyber.gov.au/publication/best-practices-for-event-logging-and-threat-detection>) — Government guidance for collecting, protecting and using security telemetry across enterprise and cloud environments.
+- [NIST Computer Forensics Tool Testing (CFTT)](<https://www.nist.gov/itl/csd/secure-systems-and-applications/computer-forensics-tool-testing-program-cftt>) — NIST test methodologies and reports for evaluating forensic tool capabilities and limitations.
 - [NIST Cybersecurity Framework 2.0](<https://csrc.nist.gov/pubs/cswp/29/the-nist-cybersecurity-framework-csf-20/final>) — Framework for governing and managing cybersecurity risk throughout the incident lifecycle.
+- [NIST National Software Reference Library (NSRL)](<https://www.nist.gov/itl/csd/secure-systems-and-applications/national-software-reference-library-nsrl>) — Reference file hashes and metadata for distinguishing known software from other evidence.
 - [NIST SP 800-86](<https://csrc.nist.gov/pubs/sp/800/86/final>) **(historical)** — NIST's 2006 forensic integration guide; useful foundations, not modern platform instructions.
 - [RFC3227 - Guidelines for Evidence Collection and Archiving](<https://www.rfc-editor.org/info/rfc3227/>) **(historical)** — Historical RFC on evidence collection and archiving; supplement with current policy.
 
@@ -16,7 +19,9 @@ Links are indexed from original publishers and repositories. Historical or archi
 
 - [Curated list of IR resources](<https://github.com/meirwah/awesome-incident-response>) — Community index of incident response resources.
 - [DFIR-IRIS](<https://github.com/dfir-iris/iris-web>) — Collaborative incident response case management and investigation platform.
+- [FIRST CSIRT Services Framework 2.1](<https://www.first.org/standards/frameworks/csirts/csirt_services_framework_v2.1>) — Service taxonomy for organizing incident handling and security response team responsibilities.
 - [IR Playbooks](<https://github.com/austinsonger/Incident-Playbook/blob/main/Playbooks/MITRE-ATTACK/Initial%20Access/T1133-Unauthorized-VPN-and-VDI-Access.md>) — Community incident response playbook example; adapt to authorized environments.
+- [Microsoft Defender for Endpoint response actions](<https://learn.microsoft.com/en-us/defender-endpoint/respond-machine-alerts>) — Official guidance for authorized device response actions and their prerequisites.
 - [NIST SP 800-61 Rev. 3](<https://csrc.nist.gov/pubs/sp/800/61/r3/final>) — Current NIST incident response recommendations aligned with CSF 2.0; supersedes Rev. 2.
 - [NIST SP 800-61 Rev. 2](<https://csrc.nist.gov/pubs/sp/800/61/r2/final>) **(superseded)** — Superseded incident handling guide; use Revision 3 for current guidance.
 
@@ -25,10 +30,13 @@ Links are indexed from original publishers and repositories. Historical or archi
 - [Arsenal Image Mounter](<https://arsenalrecon.com/downloads/>) — Mount disk images for forensic examination.
 - [BitLocker for DFIR – Part II](<https://arsenalrecon.com/insights/bitlocker-for-dfir-part-ii>) — Technical discussion of BitLocker considerations during forensic collection.
 - [CyLR](<https://github.com/orlikoski/CyLR>) — Collects common system artifacts for incident triage.
+- [DFIR-ORC](<https://github.com/DFIR-ORC/dfir-orc>) — Windows forensic artifact collection framework, useful for repeatable triage.
+- [GRR Rapid Response](<https://github.com/google/grr>) — Remote live forensic collection and investigation framework for authorized endpoints.
 - [Guymager](<https://guymager.sourceforge.io/>) — Open-source graphical forensic disk imager.
 - [KAPE](<https://www.kroll.com/en/publications/cyber/kroll-artifact-parser-extractor-kape>) — Targeted endpoint artifact collection and parsing.
 - [KAPE Files](<https://github.com/EricZimmerman/KapeFiles>) — Community artifact collection targets and processing modules for KAPE.
 - [Logicube cloner](<https://www.logicube.com/shop/category/forensics-solutions/>) — Commercial forensic disk imaging and duplication hardware.
+- [osquery documentation](<https://osquery.readthedocs.io/en/stable/>) — Operating-system instrumentation using SQL-style queries for endpoint visibility and investigation.
 - [Velociraptor](<https://docs.velociraptor.app/docs/overview/>) — Endpoint visibility, forensic artifact collection and response on authorized systems.
 - [Why cloning SSD disks is hard](<https://blog.elcomsoft.com/2019/01/life-after-trim-using-factory-access-mode-for-imaging-ssd-drives/>) — Explains SSD TRIM and limitations for forensic imaging.
 - [Wintriage](<https://www.securizame.com/wintriage-la-herramienta-de-triage-para-el-dfirer-en-windows/>) — Spanish introduction to Windows forensic triage with WinTriage.
@@ -91,7 +99,11 @@ Links are indexed from original publishers and repositories. Historical or archi
 - [HowTo: Data Exfiltration](<http://windowsir.blogspot.com/2013/07/howto-data-exfiltration.html>) *(HTTP)* — Incident-response discussion of evidence associated with data exfiltration.
 - [Introduction to Event Log Analysis Part 1 — Windows Forensics Manual 2018](<https://medium.com/@lucideus/introduction-to-event-log-analysis-part-1-windows-forensics-manual-2018-b936a1a35d8a>) — Introduction to Windows Event Log forensic analysis, part one.
 - [Kstrike (UAL Parser)](<https://github.com/brimorlabs/KStrike>) — Parser for Windows User Access Logging data.
+- [libevtx](<https://github.com/libyal/libevtx>) — Library and utilities for reading Windows XML Event Log files.
+- [libregf](<https://github.com/libyal/libregf>) — Library and utilities for examining Windows Registry hive files.
 - [LNK / Jumplist](<https://dfir.pubpub.org/pub/wfuxlu9v/release/1>) — Research on Windows Jump Lists and LNK file evidence.
+- [Microsoft security audit event 4624](<https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4624>) — Windows 10 reference for successful logons, logon types and event attributes; verify applicability to the investigated host.
+- [Microsoft security audit event 4688](<https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4688>) — Windows 10 reference for process creation audit events and field interpretation.
 - [NetworkUsageView](<https://www.nirsoft.net/utils/network_usage_view.html>) — Displays network usage information stored in Windows SRUM data.
 - [Previous Command History in PowerShell Console](<http://woshub.com/powershell-commands-history/>) *(HTTP)* — Background on locating PowerShell console history in authorized investigations.
 - [Recycle Bin Forensics](<https://atalaysblog.wordpress.com/2019/03/19/recycle-bin-forensics/>) — Practical introduction to Recycle Bin analysis.
@@ -110,6 +122,7 @@ Links are indexed from original publishers and repositories. Historical or archi
 - [USBDeview](<https://www.nirsoft.net/utils/usb_devices_view.html>) — Displays installed and previously connected USB devices.
 - [When Windows was installed](<https://www.digitalcitizen.life/simple-questions-when-was-windows-installed-my-computer/>) — Methods for examining the reported Windows installation date.
 - [Windows 10 and Windows Server 2016 security auditing and monitoring reference](<https://www.microsoft.com/en-us/download/details.aspx?id=52630>) — Microsoft reference for auditing Windows 10 and Server 2016.
+- [Windows Event Log — wevtutil](<https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/wevtutil>) — Microsoft reference for authorized Windows event log querying, export and administration.
 - [Windows Forensics: analysis of Recycle bin artifacts](<https://andreafortuna.org/2019/09/26/windows-forensics-analysis-of-recycle-bin-artifacts/>) — Explains Windows Recycle Bin artifacts and their evidentiary context.
 - [Windows Logging cheatsheets](<https://www.malwarearchaeology.com/cheat-sheets>) — Practical Windows logging and auditing reference sheets.
 - [Windows Management Instrumentation (WMI) Guide: Understanding WMI Attacks](<https://www.varonis.com/blog/wmi-windows-management-instrumentation>) — Overview of WMI and its security relevance.
@@ -121,6 +134,23 @@ Links are indexed from original publishers and repositories. Historical or archi
 - [BitsParser](<https://github.com/fireeye/BitsParser>) **(archived)** — Archived parser for Background Intelligent Transfer Service artifacts.
 - [Caching Out: The Value of Shimcache for Investigators](<https://cloud.google.com/blog/topics/threat-intelligence/caching-out-the-val>) **(historical)** — Mandiant research on using Shimcache evidence during investigations.
 - [Digging Up the Past: Windows Registry Forensics Revisited](<https://cloud.google.com/blog/topics/threat-intelligence/digging-up-the-past-windows-registry-forensics-revisited>) **(historical)** — Mandiant research into Windows Registry evidence and interpretation.
+
+## Linux & Unix forensics
+
+- [Linux Audit userspace](<https://github.com/linux-audit/audit-userspace>) — Upstream audit subsystem utilities for collecting and interpreting Linux audit records.
+- [Linux proc(5)](<https://man7.org/linux/man-pages/man5/proc.5.html>) — Linux manual describing process and kernel information exposed through the proc filesystem.
+- [Red Hat Enterprise Linux 9 — System auditing](<https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/security_hardening/auditing-the-system_security-hardening>) — Vendor reference for Linux audit configuration, audit records and reporting.
+- [systemd journal field reference](<https://www.freedesktop.org/software/systemd/man/latest/systemd.journal-fields.html>) — Upstream documentation for journal metadata and trusted event fields.
+- [systemd journalctl](<https://www.freedesktop.org/software/systemd/man/latest/journalctl.html>) — Upstream reference for reading and filtering systemd journal logs.
+- [UAC — Unix-like Artifacts Collector](<https://github.com/tclahr/uac>) — Incident response collection of forensic artifacts across Unix-like systems.
+
+## macOS & mobile forensics
+
+- [ALEAPP](<https://github.com/abrignoni/ALEAPP>) — Android artifact parser for logs, events and supported structured records.
+- [Android security documentation](<https://source.android.com/docs/security>) — AOSP reference for Android security architecture and data protection mechanisms.
+- [Apple Platform Security](<https://support.apple.com/en-euro/guide/security/welcome/web>) — Apple security architecture reference for interpreting protection, storage and platform evidence.
+- [iLEAPP](<https://github.com/abrignoni/iLEAPP>) — iOS artifact parser for logs, events and property lists.
+- [mac\_apt](<https://github.com/ydkhatri/mac_apt>) — Artifact parsing framework for examining macOS and supported iOS evidence.
 
 ## Browser forensics
 
@@ -140,11 +170,18 @@ Links are indexed from original publishers and repositories. Historical or archi
 - [Kernel PST Viewer](<https://www.nucleustechnologies.com/es/visor-de-pst.html>) — Viewer for examining PST mailbox contents.
 - [Libpff](<https://github.com/libyal/libpff>) — Library and tools for accessing Outlook Personal Folder files.
 - [Metaspike CTF – Week 1 – “It’s legit, honest!”](<https://thinkdfir.com/2020/12/21/metaspike-ctf-week-1-its-legit-honest/>) — Email forensics CTF walkthrough for controlled training.
+- [Microsoft Defender for Office 365 anti-spam message headers](<https://learn.microsoft.com/en-us/defender-office-365/message-headers-eop-mdo>) — Vendor documentation for interpreting email filtering and authentication metadata.
+- [Microsoft Defender for Office 365 Threat Explorer](<https://learn.microsoft.com/en-us/defender-office-365/threat-explorer-threat-hunting>) — Official guidance for investigating suspicious messages using authorized email telemetry.
 - [Purview audit log: Exchange inbox rules](<https://learn.microsoft.com/en-us/purview/audit-log-search-mailbox-rules>) — Official procedure for investigating mailbox rule changes in authorized Microsoft 365 tenants.
+- [RFC 6376 — DKIM](<https://www.rfc-editor.org/info/rfc6376/>) — DomainKeys Identified Mail signature format and validation reference.
+- [RFC 7208 — SPF](<https://www.rfc-editor.org/info/rfc7208/>) — Sender Policy Framework specification for interpreting sending-domain authorization results.
+- [RFC 9989 — DMARC](<https://www.rfc-editor.org/info/rfc9989/>) — Updated DMARC protocol specification for interpreting domain alignment and authentication policy.
+- [RFC 9990 — DMARC aggregate reporting](<https://www.rfc-editor.org/info/rfc9990/>) — Updated specification for interpreting aggregate DMARC reports.
 
 ## Document, file & image analysis
 
 - [ExifTool](<https://github.com/exiftool/exiftool>) — Reads and inspects metadata across many file formats.
+- [FLARE capa](<https://github.com/mandiant/capa>) — Static analysis tool for identifying capabilities in suspicious executables in controlled environments.
 - [FLARE FLOSS](<https://github.com/mandiant/flare-floss>) — Static extraction of strings from suspicious binaries in isolated forensic analysis.
 - [FOCA](<https://github.com/ElevenPaths/FOCA>) — Tool for document metadata inspection and hidden information discovery.
 - [Image forensics](<https://github.com/GuidoBartoli/sherloq>) — Image forensic analysis toolkit for examining image characteristics.
@@ -161,24 +198,39 @@ Links are indexed from original publishers and repositories. Historical or archi
 - [Palo Alto Networks traffic log fields](<https://docs.paloaltonetworks.com/ngfw/administration/monitoring/use-syslog-for-monitoring/syslog-field-descriptions/traffic-log-fields>) — Vendor field reference for NGFW traffic events; match the deployed PAN-OS version.
 - [Suricata EVE JSON output (8.0.0)](<https://docs.suricata.io/en/suricata-8.0.0/output/eve/eve-json-output.html>) — Version-specific reference for IDS/IPS event types and JSON output.
 - [Wireshark](<https://www.wireshark.org/>) — Packet capture and protocol analysis.
+- [Wireshark User's Guide](<https://www.wireshark.org/docs/wsug_html_chunked/>) — Official packet analysis documentation covering capture files, display filters and protocol dissection.
 - [Xplico](<http://www.xplico.org/>) *(HTTP)* — Network forensic analysis utility for captured network traffic.
 - [Zeek common logs](<https://docs.zeek.org/en/current/reference/logs/index.html>) — Reference for interpreting structured network monitoring logs.
 
 ## Cloud, identity & virtualization
 
 - [AWS CloudTrail](<https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html>) — Official reference for recording and investigating AWS account activity.
+- [AWS GuardDuty findings](<https://docs.aws.amazon.com/guardduty/latest/ug/guardduty_findings.html>) — Vendor reference for examining and contextualizing GuardDuty security findings.
 - [AWS Security Incident Response User Guide](<https://docs.aws.amazon.com/security-ir/latest/userguide/>) — AWS guidance on incident response and preparation in cloud environments.
+- [AWS VPC Flow Logs](<https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs.html>) — Official reference for network-flow records and traffic visibility in AWS.
+- [Azure Monitor Activity Log](<https://learn.microsoft.com/en-us/azure/azure-monitor/fundamentals/activity-log>) — Azure control-plane event reference for investigating resource operations.
 - [DFIR-O365RC](<https://github.com/ANSSI-FR/DFIR-O365RC>) — ANSSI module for Office 365 and Azure log collection.
 - [Digital Forensic Analysisof Amazon Linux EC2 Instances](<https://www.giac.org/paper/gcfa/13310/digital-forensic-analysis-amazon-linux-ec2-instances/123500>) — Research paper on acquiring and analyzing Amazon EC2 Linux evidence.
+- [Google Cloud Armor per-request logging](<https://docs.cloud.google.com/armor/docs/request-logging>) — Official reference for interpreting web security policy evaluations and request outcomes.
 - [Google Cloud Audit Logs](<https://docs.cloud.google.com/logging/docs/audit/>) — Audit log types and coverage for Google Cloud resource activity.
+- [Google Cloud Load Balancer logging](<https://docs.cloud.google.com/load-balancing/docs/https/https-logging-monitoring>) — Reference for HTTP(S) load-balancer request logs and response metadata.
+- [Google Cloud VPC Flow Logs](<https://docs.cloud.google.com/vpc/docs/flow-logs>) — Network-flow logging documentation covering collection, metadata and sampling considerations.
 - [Hawk](<https://github.com/T0pCyber/hawk>) — PowerShell-based collection of Microsoft 365 incident investigation artifacts.
 - [How to conduct live network forensics in GCP](<https://cloud.google.com/blog/products/identity-security/how-to-use-live-forensics-to-analyze-a-cyberattack>) — Google Cloud case study on live network forensic investigation.
 - [How to extract a RAM dump from a running VirtualBox machine](<https://andreafortuna.org/2017/06/23/how-to-extract-a-ram-dump-from-a-running-virtualbox-machine/>) — Historical guide to acquiring memory from VirtualBox guests.
+- [Microsoft Entra ID audit logs](<https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-audit-logs>) — Reference for directory activity, administrative changes and identity investigation context.
 - [Microsoft Entra ID sign-in logs](<https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-sign-ins>) — Reference for interpreting sign-in observations during identity investigations.
 - [Microsoft Purview audit log properties](<https://learn.microsoft.com/en-us/purview/audit-log-detailed-properties?view=o365-worldwide>) — Microsoft reference for detailed Unified Audit Log activity fields.
 - [Microsoft Purview Audit solutions](<https://learn.microsoft.com/en-us/purview/audit-solutions-overview>) — Overview of Microsoft Purview Audit capabilities and coverage.
 - [Microsoft Purview mailbox auditing](<https://learn.microsoft.com/en-us/purview/audit-mailboxes?view=o365-worldwide>) — Microsoft reference for mailbox audit configuration and supported actions.
+- [NIST SP 800-201 — Cloud Computing Forensic Reference Architecture](<https://csrc.nist.gov/pubs/sp/800/201/final>) — NIST reference architecture for addressing forensic readiness and evidence in cloud environments.
 - [Proxmox RAM dump](<https://forum.proxmox.com/threads/dump-guest-memory.63365/>) — Community discussion of collecting memory from Proxmox guests.
+
+## Containers & Kubernetes forensics
+
+- [Docker container logs](<https://docs.docker.com/engine/logging/>) — Official reference for container log access and logging-driver behavior.
+- [Falco documentation](<https://falco.org/docs/>) — Upstream runtime security monitoring documentation for Linux and cloud-native workloads.
+- [Kubernetes audit logging](<https://kubernetes.io/docs/tasks/debug/debug-cluster/audit/>) — Upstream documentation for Kubernetes API audit events, policies and backends.
 
 ## Application & remote access forensics
 
@@ -191,16 +243,37 @@ Links are indexed from original publishers and repositories. Historical or archi
 
 - [Google Security Operations UDM overview](<https://docs.cloud.google.com/chronicle/docs/event-processing/udm-overview>) — Official normalized event model reference for interpreting Chronicle telemetry.
 - [Google Security Operations UDM search](<https://docs.cloud.google.com/chronicle/docs/investigation/udm-search>) — Official investigation search reference for normalized security events.
+- [Google Security Operations YARA-L rules](<https://docs.cloud.google.com/chronicle/docs/yara-l/yara-l-2-0-examples>) — Official examples of single- and multi-event detection rules for defensive correlation.
 - [Hayabusa](<https://github.com/Yamato-Security/hayabusa>) — Windows event log threat hunting and forensic timeline generation with Sigma-based detections.
+- [Microsoft Defender XDR advanced hunting overview](<https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-overview>) — Official overview of exploring security telemetry through advanced hunting.
 - [Microsoft Defender XDR advanced hunting schema](<https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-schema-tables>) — Official table descriptions for interpreting endpoint, identity, email and other hunting telemetry.
 - [MITRE ATT&CK Data Components](<https://attack.mitre.org/datacomponents/>) — Telemetry components that support investigative coverage and detection design.
 - [MITRE ATT&CK Detection Strategies](<https://attack.mitre.org/detectionstrategies/>) — Official detection strategies for mapping threats to observable behavior.
 - [MITRE D3FEND](<https://d3fend.mitre.org/>) — Knowledge base of defensive techniques and their relationship to digital artifacts.
 - [Sigma documentation](<https://sigmahq.io/docs/>) — Portable detection-rule format for translating log-based detection logic across SIEMs.
+- [SigmaHQ detection rules](<https://github.com/SigmaHQ/sigma>) — Canonical repository of portable detection rules; validate against local telemetry before deployment.
+- [Splunk Security Content](<https://research.splunk.com/>) — Vendor research catalog of detection analytics and investigation context.
+
+## SOC platforms & log normalization
+
+- [ArcSight Common Event Format (CEF)](<https://www.microfocus.com/documentation/arcsight/arcsight-smartconnectors-8.3/cef-implementation-standard/Content/CEF/Chapter%201%20What%20is%20CEF.htm>) — Version-specific vendor documentation explaining the CEF event format.
+- [Elastic Common Schema (ECS)](<https://www.elastic.co/docs/reference/ecs>) — Vendor schema reference for interpreting normalized security and observability fields.
+- [Google Security Operations UDM field list](<https://docs.cloud.google.com/chronicle/docs/reference/udm-field-list>) — Official field-level reference for normalized security events and entity attributes.
+- [Microsoft Sentinel ASIM](<https://learn.microsoft.com/en-us/azure/sentinel/normalization>) — Microsoft reference for cross-source security event normalization.
+- [Open Cybersecurity Schema Framework (OCSF)](<https://schema.ocsf.io/>) — Official schema browser for normalized cybersecurity event classes and attributes.
+- [RFC 5424 — Syslog Protocol](<https://www.rfc-editor.org/info/rfc5424/>) — Protocol specification for syslog headers, timestamps and structured event data.
+- [Security Onion 2.4 documentation](<https://docs.securityonion.net/en/2.4/>) — Maintainer documentation for network security monitoring, alerting and investigation workflows.
+- [Splunk Common Information Model 8.9](<https://help.splunk.com/en/data-management/common-information-model/8.9/introduction/overview-of-the-splunk-common-information-model>) — Vendor reference for shared security data models and normalized fields; check deployed version.
+- [Splunk Enterprise Security 8.7 investigations](<https://help.splunk.com/en/splunk-enterprise-security-8/user-guide/8.7/mission-control/start-investigations-in-splunk-enterprise-security>) — Official documentation for creating and managing investigations in the supported product version.
 
 ## Threat intelligence
 
+- [CISA Known Exploited Vulnerabilities (KEV) data](<https://github.com/cisagov/kev-data>) — CISA's official repository mirror of the known exploited vulnerabilities catalog.
+- [FIRST CVSS 4.0](<https://www.first.org/cvss/v4.0/>) — Official specification for communicating vulnerability severity; not a measure of local exposure.
+- [FIRST EPSS](<https://www.first.org/epss/>) — Probability-based vulnerability exploitation forecast to support risk prioritization.
+- [FIRST Traffic Light Protocol (TLP)](<https://www.first.org/tlp/>) — Official information-sharing labels for handling threat intelligence and incident information.
 - [MISP Project](<https://www.misp-project.org/>) — Threat intelligence management and structured information sharing, including indicators and context.
+- [MITRE ATT&CK STIX data](<https://github.com/mitre-attack/attack-stix-data>) — Official machine-readable ATT&CK datasets for defensive coverage and threat intelligence mapping.
 - [OASIS STIX/TAXII documentation](<https://oasis-open.github.io/cti-documentation/>) — Standards and reference material for structured threat intelligence representation and exchange.
 
 ## Reporting & expert testimony
@@ -220,6 +293,7 @@ Links are indexed from original publishers and repositories. Historical or archi
 
 - [DFIR Artifact Museum](<https://github.com/AndrewRathbun/DFIRArtifactMuseum>) — Research collection of operating-system artifacts for parser validation and training.
 - [Digital Corpora - Forensic Images & Scenarios](<https://digitalcorpora.org/>) — Public forensic image and scenario collections for research and training.
+- [NIST Computer Forensic Reference Data Sets (CFReDS)](<https://www.nist.gov/programs-projects/computer-forensic-reference-data-sets>) — Official NIST project page for documented forensic datasets and validation resources.
 - [OTRF Security Datasets](<https://github.com/OTRF/Security-Datasets>) — Example security telemetry datasets for detection development and analysis.
 - [Publicly available PCAP files - Network forensics](<http://www.netresec.com/?page=PcapFiles>) *(HTTP)* — Index of publicly available packet captures for isolated training.
 - [SANS Digital Forensics Cheatsheets](<https://www.sans.org/posters?focus-area=digital-forensics>) — Visual reference posters for forensic analysis and incident response.

@@ -2,18 +2,20 @@
 
 A curated list of resources for digital forensics, incident response, SOC investigations and threat hunting.
 
-**150 resources** · Updated 22 December 2026 · [Changelog](CHANGELOG.md) · [Resources pending review](REVIEW.md)
+**177 resources** · Updated 22 December 2026 · [Changelog](CHANGELOG.md) · [Resources pending review](REVIEW.md)
 
 Links are indexed from original publishers and repositories. Historical or archived resources are marked; a successful page or repository check does not establish safety, maintenance, licensing or production compatibility. Use tools and datasets only on authorized systems or isolated labs.
 
 ## Standards & fundamentals
 
+- [NIST Cybersecurity Framework 2.0](<https://csrc.nist.gov/pubs/cswp/29/the-nist-cybersecurity-framework-csf-20/final>) — Framework for governing and managing cybersecurity risk throughout the incident lifecycle.
 - [NIST SP 800-86](<https://csrc.nist.gov/pubs/sp/800/86/final>) **(historical)** — NIST's 2006 forensic integration guide; useful foundations, not modern platform instructions.
 - [RFC3227 - Guidelines for Evidence Collection and Archiving](<https://www.rfc-editor.org/info/rfc3227/>) **(historical)** — Historical RFC on evidence collection and archiving; supplement with current policy.
 
 ## Incident response
 
 - [Curated list of IR resources](<https://github.com/meirwah/awesome-incident-response>) — Community index of incident response resources.
+- [DFIR-IRIS](<https://github.com/dfir-iris/iris-web>) — Collaborative incident response case management and investigation platform.
 - [IR Playbooks](<https://github.com/austinsonger/Incident-Playbook/blob/main/Playbooks/MITRE-ATTACK/Initial%20Access/T1133-Unauthorized-VPN-and-VDI-Access.md>) — Community incident response playbook example; adapt to authorized environments.
 - [NIST SP 800-61 Rev. 3](<https://csrc.nist.gov/pubs/sp/800/61/r3/final>) — Current NIST incident response recommendations aligned with CSF 2.0; supersedes Rev. 2.
 - [NIST SP 800-61 Rev. 2](<https://csrc.nist.gov/pubs/sp/800/61/r2/final>) **(superseded)** — Superseded incident handling guide; use Revision 3 for current guidance.
@@ -25,7 +27,9 @@ Links are indexed from original publishers and repositories. Historical or archi
 - [CyLR](<https://github.com/orlikoski/CyLR>) — Collects common system artifacts for incident triage.
 - [Guymager](<https://guymager.sourceforge.io/>) — Open-source graphical forensic disk imager.
 - [KAPE](<https://www.kroll.com/en/publications/cyber/kroll-artifact-parser-extractor-kape>) — Targeted endpoint artifact collection and parsing.
+- [KAPE Files](<https://github.com/EricZimmerman/KapeFiles>) — Community artifact collection targets and processing modules for KAPE.
 - [Logicube cloner](<https://www.logicube.com/shop/category/forensics-solutions/>) — Commercial forensic disk imaging and duplication hardware.
+- [Velociraptor](<https://docs.velociraptor.app/docs/overview/>) — Endpoint visibility, forensic artifact collection and response on authorized systems.
 - [Why cloning SSD disks is hard](<https://blog.elcomsoft.com/2019/01/life-after-trim-using-factory-access-mode-for-imaging-ssd-drives/>) — Explains SSD TRIM and limitations for forensic imaging.
 - [Wintriage](<https://www.securizame.com/wintriage-la-herramienta-de-triage-para-el-dfirer-en-windows/>) — Spanish introduction to Windows forensic triage with WinTriage.
 
@@ -46,6 +50,7 @@ Links are indexed from original publishers and repositories. Historical or archi
 
 - [analyzeMFT](<https://github.com/rowingdude/analyzeMFT>) — Python-based NTFS MFT parser.
 - [bulk\_extractor](<https://github.com/simsong/bulk_extractor>) — Extracts features from disk images and raw data without relying on file systems.
+- [Dissect](<https://github.com/fox-it/dissect>) — Framework for accessing and analyzing forensic artifacts from disk and file formats.
 - [FAT32 overview](<http://ntfs.com/fat_systems.htm>) *(HTTP)* — Reference for FAT12, FAT16 and FAT32 structures.
 - [File Signatures (aka magic bytes)](<https://en.wikipedia.org/wiki/List_of_file_signatures>) — Common file magic bytes for file identification and carving.
 - [MFT structure](<http://ntfs.com/ntfs-mft.htm>) *(HTTP)* — Technical reference for the NTFS Master File Table.
@@ -99,6 +104,7 @@ Links are indexed from original publishers and repositories. Historical or archi
 - [SRUM Forensics #DFIR](<https://esmyl.medium.com/srum-forensics-dfir-aa9522a925c5>) — Introduction to the System Resource Usage Monitor forensic artifact.
 - [SRUM-dump](<https://github.com/MarkBaggett/srum-dump>) — Extracts and reports System Resource Usage Monitor records.
 - [Superfetch](<https://www.sans.org/blog/what-is-new-in-windows-application-execution/>) — Discussion of execution artifacts, including application activity evidence.
+- [Sysmon](<https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon>) — Official documentation for Windows system activity telemetry and configuration.
 - [UAL Thank Us Later: Leveraging User Access Logging for Forensic Investigations](<https://www.crowdstrike.com/blog/user-access-logging-ual-overview/>) — Explains User Access Logging as an investigative source.
 - [USB Devices in Windows Forensic Analysis](<https://andreafortuna.org/2018/02/09/usb-devices-in-windows-forensic-analysis/>) — Overview of Windows USB-device artifacts.
 - [USBDeview](<https://www.nirsoft.net/utils/usb_devices_view.html>) — Displays installed and previously connected USB devices.
@@ -134,14 +140,17 @@ Links are indexed from original publishers and repositories. Historical or archi
 - [Kernel PST Viewer](<https://www.nucleustechnologies.com/es/visor-de-pst.html>) — Viewer for examining PST mailbox contents.
 - [Libpff](<https://github.com/libyal/libpff>) — Library and tools for accessing Outlook Personal Folder files.
 - [Metaspike CTF – Week 1 – “It’s legit, honest!”](<https://thinkdfir.com/2020/12/21/metaspike-ctf-week-1-its-legit-honest/>) — Email forensics CTF walkthrough for controlled training.
+- [Purview audit log: Exchange inbox rules](<https://learn.microsoft.com/en-us/purview/audit-log-search-mailbox-rules>) — Official procedure for investigating mailbox rule changes in authorized Microsoft 365 tenants.
 
 ## Document, file & image analysis
 
 - [ExifTool](<https://github.com/exiftool/exiftool>) — Reads and inspects metadata across many file formats.
+- [FLARE FLOSS](<https://github.com/mandiant/flare-floss>) — Static extraction of strings from suspicious binaries in isolated forensic analysis.
 - [FOCA](<https://github.com/ElevenPaths/FOCA>) — Tool for document metadata inspection and hidden information discovery.
 - [Image forensics](<https://github.com/GuidoBartoli/sherloq>) — Image forensic analysis toolkit for examining image characteristics.
 - [oletools](<https://github.com/decalage2/oletools>) — Analyzes document structures and embedded content in Office files.
 - [peepdf](<http://eternal-todo.com/tools/peepdf-pdf-analysis-tool>) *(HTTP)* — PDF structure analysis tool for examining suspicious documents.
+- [YARA-X](<https://github.com/VirusTotal/yara-x>) — Rule-based file and memory classification engine written in Rust.
 
 ## Network forensics
 
@@ -149,17 +158,23 @@ Links are indexed from original publishers and repositories. Historical or archi
 - [Fiddler](<http://www.telerik.com/fiddler>) *(HTTP)* — Web traffic inspection and HTTP troubleshooting proxy.
 - [Making the Most Out of WLAN Event Log Artifacts](<https://www.sans.org/blog/making-the-most-out-of-wlan-event-log-artifacts/>) — Investigative use of Windows wireless network event logs.
 - [My5tery solved](<https://www.securityartwork.es/2019/05/21/my5tery-solved/#more-28294>) — Spanish-language network forensic investigation walkthrough.
+- [Palo Alto Networks traffic log fields](<https://docs.paloaltonetworks.com/ngfw/administration/monitoring/use-syslog-for-monitoring/syslog-field-descriptions/traffic-log-fields>) — Vendor field reference for NGFW traffic events; match the deployed PAN-OS version.
+- [Suricata EVE JSON output (8.0.0)](<https://docs.suricata.io/en/suricata-8.0.0/output/eve/eve-json-output.html>) — Version-specific reference for IDS/IPS event types and JSON output.
 - [Wireshark](<https://www.wireshark.org/>) — Packet capture and protocol analysis.
 - [Xplico](<http://www.xplico.org/>) *(HTTP)* — Network forensic analysis utility for captured network traffic.
+- [Zeek common logs](<https://docs.zeek.org/en/current/reference/logs/index.html>) — Reference for interpreting structured network monitoring logs.
 
 ## Cloud, identity & virtualization
 
+- [AWS CloudTrail](<https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html>) — Official reference for recording and investigating AWS account activity.
 - [AWS Security Incident Response User Guide](<https://docs.aws.amazon.com/security-ir/latest/userguide/>) — AWS guidance on incident response and preparation in cloud environments.
 - [DFIR-O365RC](<https://github.com/ANSSI-FR/DFIR-O365RC>) — ANSSI module for Office 365 and Azure log collection.
 - [Digital Forensic Analysisof Amazon Linux EC2 Instances](<https://www.giac.org/paper/gcfa/13310/digital-forensic-analysis-amazon-linux-ec2-instances/123500>) — Research paper on acquiring and analyzing Amazon EC2 Linux evidence.
+- [Google Cloud Audit Logs](<https://docs.cloud.google.com/logging/docs/audit/>) — Audit log types and coverage for Google Cloud resource activity.
 - [Hawk](<https://github.com/T0pCyber/hawk>) — PowerShell-based collection of Microsoft 365 incident investigation artifacts.
 - [How to conduct live network forensics in GCP](<https://cloud.google.com/blog/products/identity-security/how-to-use-live-forensics-to-analyze-a-cyberattack>) — Google Cloud case study on live network forensic investigation.
 - [How to extract a RAM dump from a running VirtualBox machine](<https://andreafortuna.org/2017/06/23/how-to-extract-a-ram-dump-from-a-running-virtualbox-machine/>) — Historical guide to acquiring memory from VirtualBox guests.
+- [Microsoft Entra ID sign-in logs](<https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-sign-ins>) — Reference for interpreting sign-in observations during identity investigations.
 - [Microsoft Purview audit log properties](<https://learn.microsoft.com/en-us/purview/audit-log-detailed-properties?view=o365-worldwide>) — Microsoft reference for detailed Unified Audit Log activity fields.
 - [Microsoft Purview Audit solutions](<https://learn.microsoft.com/en-us/purview/audit-solutions-overview>) — Overview of Microsoft Purview Audit capabilities and coverage.
 - [Microsoft Purview mailbox auditing](<https://learn.microsoft.com/en-us/purview/audit-mailboxes?view=o365-worldwide>) — Microsoft reference for mailbox audit configuration and supported actions.
@@ -171,6 +186,22 @@ Links are indexed from original publishers and repositories. Historical or archi
 - [RDP Forensics](<https://dfironthemountain.wordpress.com/2019/02/15/rdp-event-log-dfir/>) — Introduction to Remote Desktop Protocol forensic event logs.
 - [Windows RDP-Related Event Logs: Identification, Tracking, and Investigation](<https://ponderthebits.com/2018/02/windows-rdp-related-event-logs-identification-tracking-and-investigation/>) — Reference for identifying and correlating RDP-related Windows events.
 - [WhatsApp Web IndexedDB forensic research](<https://www.mdpi.com/1999-5903/12/11/184>) **(historical)** — 2020 study of IndexedDB artifacts associated with WhatsApp Web.
+
+## Detection engineering & threat hunting
+
+- [Google Security Operations UDM overview](<https://docs.cloud.google.com/chronicle/docs/event-processing/udm-overview>) — Official normalized event model reference for interpreting Chronicle telemetry.
+- [Google Security Operations UDM search](<https://docs.cloud.google.com/chronicle/docs/investigation/udm-search>) — Official investigation search reference for normalized security events.
+- [Hayabusa](<https://github.com/Yamato-Security/hayabusa>) — Windows event log threat hunting and forensic timeline generation with Sigma-based detections.
+- [Microsoft Defender XDR advanced hunting schema](<https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-schema-tables>) — Official table descriptions for interpreting endpoint, identity, email and other hunting telemetry.
+- [MITRE ATT&CK Data Components](<https://attack.mitre.org/datacomponents/>) — Telemetry components that support investigative coverage and detection design.
+- [MITRE ATT&CK Detection Strategies](<https://attack.mitre.org/detectionstrategies/>) — Official detection strategies for mapping threats to observable behavior.
+- [MITRE D3FEND](<https://d3fend.mitre.org/>) — Knowledge base of defensive techniques and their relationship to digital artifacts.
+- [Sigma documentation](<https://sigmahq.io/docs/>) — Portable detection-rule format for translating log-based detection logic across SIEMs.
+
+## Threat intelligence
+
+- [MISP Project](<https://www.misp-project.org/>) — Threat intelligence management and structured information sharing, including indicators and context.
+- [OASIS STIX/TAXII documentation](<https://oasis-open.github.io/cti-documentation/>) — Standards and reference material for structured threat intelligence representation and exchange.
 
 ## Reporting & expert testimony
 
@@ -187,7 +218,9 @@ Links are indexed from original publishers and repositories. Historical or archi
 
 ## Training & datasets
 
+- [DFIR Artifact Museum](<https://github.com/AndrewRathbun/DFIRArtifactMuseum>) — Research collection of operating-system artifacts for parser validation and training.
 - [Digital Corpora - Forensic Images & Scenarios](<https://digitalcorpora.org/>) — Public forensic image and scenario collections for research and training.
+- [OTRF Security Datasets](<https://github.com/OTRF/Security-Datasets>) — Example security telemetry datasets for detection development and analysis.
 - [Publicly available PCAP files - Network forensics](<http://www.netresec.com/?page=PcapFiles>) *(HTTP)* — Index of publicly available packet captures for isolated training.
 - [SANS Digital Forensics Cheatsheets](<https://www.sans.org/posters?focus-area=digital-forensics>) — Visual reference posters for forensic analysis and incident response.
 

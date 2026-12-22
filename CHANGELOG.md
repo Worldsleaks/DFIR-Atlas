@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.0 — 2026-12-22
+
+- Added 27 carefully selected links to official standards, publisher documentation, defensive open-source tools, and research datasets.
+- Expanded SOC investigations: Sigma, ATT&CK detection strategies, Defender XDR, Entra ID, Google Security Operations, AWS and Google Cloud logs, network telemetry, and threat intelligence.
+- Kept a single categorized README with one-sentence descriptions, plus the review queue.
+
 ## 0.2.0 — 2026-12-22
 
 - Structural and editorial audit of all 273 original records and 291 resource rows.
